@@ -21,14 +21,14 @@ st.set_page_config(
 # ------------------------- Starter lexicons -------------------------
 
 SYLHETI_WORDS = {
-    "ami", "amra", "tumi", "tumra", "tomra", "tora",
+    "amra", "tui", "tumra", "tomra", "tora",
     "ajke", "aijka", "ajk", "aij",
     "jaimu", "jam", "jamu", "jaiba", "jaibo",
-    "khaimu", "khai", "kha", "khamu",
+    "khaimu", "khai", "kha", "khamu","khaitam","khaisina",
     "gese", "gesey", "ase", "ache", "asey", "nai",
     "o", "ar", "r", "na", "ki", "kita", "kene",
     "tumare", "amare", "amar", "tumar", "tor", "tar", "oder",
-    "bari", "ghor", "bhat", "pani", "ma", "baba",
+    "bari", "ghor", "bhat", "pani", "amma", "abba",
     "kori", "korbo", "korim", "gesilam", "dekhmu", "dekhbo",
     "dekhi", "dakho", "koi", "kun", "kuno", "manush",
     "bhalo", "valo", "kharap", "onek", "beshi", "kom",
@@ -334,7 +334,7 @@ elif page == "Dataset Analyzer":
             st.error(f"Could not read or analyze this CSV: {exc}")
 
     if "batch_tokens" in st.session_state:
-        token_df = st.session_state["batch_tokens"].copy()
+        token_df = st.session_state["batch_tokens"].copy().reset_index(drop=True)
         sentence_df = st.session_state["batch_sentences"].copy()
         boundary_df = st.session_state["batch_boundaries"].copy()
         st.markdown("### Dataset summary")
@@ -363,7 +363,7 @@ elif page == "Dataset Analyzer":
                 "Language": st.column_config.SelectboxColumn("Language", options=LANGUAGES, required=True),
                 "POS": st.column_config.SelectboxColumn("POS", options=POS_TAGS, required=True),
             },
-            key="token_editor",
+            key="token_editor_v2",
         )
         st.markdown("### Detected code-switch boundaries")
         if not boundary_df.empty:
