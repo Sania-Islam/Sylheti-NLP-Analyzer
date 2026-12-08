@@ -21,7 +21,7 @@ st.set_page_config(
 # ------------------------- Starter lexicons -------------------------
 
 SYLHETI_WORDS = {
-    "amra", "tui", "tumra", "tomra", "tora",
+     "ami", "amra", "tui", "tumra", "tomra", "tora",
     "ajke", "aijka", "ajk", "aij",
     "jaimu", "jam", "jamu", "jaiba", "jaibo",
     "khaimu", "khai", "kha", "khamu","khaitam","khaisina",
@@ -30,10 +30,13 @@ SYLHETI_WORDS = {
     "tumare", "amare", "amar", "tumar", "tor", "tar", "oder",
     "bari", "ghor", "bhat", "pani", "amma", "abba",
     "kori", "korbo", "korim", "gesilam", "dekhmu", "dekhbo",
-    "dekhi", "dakho", "koi", "kun", "kuno", "manush",
-    "bhalo", "valo", "kharap", "onek", "beshi", "kom",
-    "ekhon", "hon", "hune", "aita", "oita", "eita", "eikhane",
-    "oikhane", "kintu", "jodi", "tahole", "ken", "karon",
+    "dekhi", "dakho", "koi", "kun", "kuno", "manush", "aibay", "kaitam", 
+    "bhalo", "valo", "kharap", "onek", "beshi", "kom", "kormu", "kotosmy", "bade",
+    "ekhon", "hon", "hune", "aita", "oita", "eita", "eikhane", "aw", "sari", "chari",
+    "oikhane", "kintu", "jodi", "tahole", "ken", "karon","dekat", "Amr","dibo", "kaj",
+    "soril", "bala", "nay", "ekloge", "baire", "kaimu", "koydin", "bade", "notun", "ekta",
+    "or", "borti", "oimu", "ami", "khub", "lagi", "somoy", "korsi", "jaitam", "kaibay", "taratari",
+    
 }
 
 ENGLISH_WORDS = {
